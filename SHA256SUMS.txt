@@ -1,2 +1,2 @@
-84b720472223b6ae5aee1d2e400a32d5e7307b89574bdcfd1dc02b8e88cd7fdb  CUE64-Setup-1.0.exe
-bca75568a0e8bcb0ee5eb7c794ef7e1d833aef1b8237a43cf5cedf2c8af5de7f  CUE64-1.0-Windows-x64.zip
+9a8f733a507ffdacbb98a16e85cf0d12020109367b43bf43bf00c5c7593dd64c  CUE64-Setup-1.0.exe
+4df9aca2599830bb8e6bf6e3cfed5a88d415ad098238b1301513e1ec0dffca26  CUE64-1.0-Windows-x64.zip
